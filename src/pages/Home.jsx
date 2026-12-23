@@ -73,6 +73,17 @@ export default function HomePage() {
               ongoing website support to targeted improvements, I help visitors
               understand your business and get in touch.
             </p>
+            <div className="mt-6 flex items-center gap-3 text-sm font-medium text-slate-600">
+              <Award
+                size={22}
+                className="shrink-0 text-[#00bf63]"
+                aria-hidden="true"
+              />
+              <p>
+                Over 8 years of digital experience, including leading an
+                award-winning website redevelopment project.
+              </p>
+            </div>
             <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
               <Button
                 to="/contact"
@@ -90,7 +101,7 @@ export default function HomePage() {
                 <FileText size={18} /> View One-Pager
               </Button>
             </div>
-            <div className="mt-12 flex flex-wrap gap-5 text-sm font-medium text-slate-600 [@media(max-width:639px)]:justify-center [@media(max-width:639px)]:text-xs">
+            <div className="mt-12 grid grid-cols-[auto_auto] justify-center gap-x-5 gap-y-4 text-xs font-medium text-slate-600 sm:flex sm:justify-start sm:text-sm">
               {[
                 "UX & Usability",
                 "SEO & Visibility",
@@ -101,17 +112,6 @@ export default function HomePage() {
                   <CheckCircle2 size={16} className="text-[#00bf63]" /> {item}
                 </span>
               ))}
-            </div>
-            <div className="mt-6 flex items-center gap-3 text-sm font-medium text-slate-600">
-              <Award
-                size={22}
-                className="shrink-0 text-[#00bf63]"
-                aria-hidden="true"
-              />
-              <p>
-                Over 8 years of digital experience, including leading an
-                award-winning website redevelopment project.
-              </p>
             </div>
           </div>
         </div>

@@ -24,15 +24,18 @@ export const projects = [
   },
   {
     id: 2,
-    title: "More projects coming soon",
+    title: "Moedabarber Studios",
     summary:
-      "Additional website optimisation case studies will be added here as they become available.",
-    image: "/projects/coming-soon.webp",
-    imageAlt: "Image of the words coming soon!",
-    tags: ["UX", "SEO", "Performance"],
-    role: "Future project details will be added here.",
-    focus: "More examples of website optimisation work",
-    recognition: "Results and outcomes will be shared where available.",
+      "A small business website optimisation project focused on improving the customer booking journey, mobile experience, SEO and overall website presentation.",
+    image: "/projects/moedabarber-thumbnail.webp",
+    imageAlt: "Screenshot of the optimised Moedabarber Studios website.",
+    tags: ["UX", "UI", "Booking Journey", "Mobile Optimisation", "SEO"],
+    role: "Delivered website improvements as an independent website optimisation specialist.",
+    focus:
+      "Reducing friction in the booking process, improving usability and refining the website layout.",
+    outcome:
+      "Positive feedback from both the business owner and customers on the improved website and simplified booking experience.",
+    caseStudy: "/featuredwork/moedabarber-studios",
     link: null,
   },
 ];

@@ -6,7 +6,6 @@ import Button from "../components/Button";
 import {
   ArrowRight,
   CheckCircle2,
-  ExternalLink,
   FileText,
   Gauge,
   MousePointerClick,
@@ -15,6 +14,7 @@ import {
   ShieldCheck,
   Sparkles,
   MapPinned,
+  Award,
 } from "lucide-react";
 
 export default function HomePage() {
@@ -101,30 +101,46 @@ export default function HomePage() {
                 </span>
               ))}
             </div>
+            <div className="mt-6 flex items-center gap-3 text-sm font-medium text-slate-600">
+              <Award
+                size={22}
+                className="shrink-0 text-[#00bf63]"
+                aria-hidden="true"
+              />
+              <p>
+                Over 8 years of digital experience, including leading an
+                award-winning website redevelopment project.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
       <section
-        id="recentwork"
+        id="featuredwork"
         className="scroll-mt-24 relative overflow-hidden bg-[#f7faf7] px-5 py-24 md:px-8"
       >
         <AnimatedShapes density="low" />
+
         <div className="relative mx-auto max-w-7xl border-t border-slate-200 pt-16">
-          <SectionHeader
-            eyebrow="Recent Work"
-            title="Office of the Small Business Commissioner & Fair Payment Code"
-          />
+          <SectionHeader eyebrow="Featured Work" title="Moedabarber Studios" />
+
           <div className="max-w-3xl">
             <p className="text-lg leading-8 text-slate-700">
-              Led the relaunch and ongoing optimisation of the OSBC website and
-              Fair Payment Code site, improving usability, accessibility and
-              engagement. The project was later recognised with a Vega Award
-              which recognised its strong user experience and design as part of
-              a larger project.
+              Optimised Moedabarber Studios website, improving the customer
+              booking journey, mobile experience, search visibility and overall
+              website presentation to make it easier for customers to navigate
+              and book appointments.
             </p>
+
             <div className="mt-7 flex flex-wrap gap-2">
-              {["UX", "Accessibility", "Performance", "SEO"].map((tag) => (
+              {[
+                "Website Optimisation",
+                "User Experience",
+                "Booking Journey",
+                "Mobile Optimisation",
+                "SEO",
+              ].map((tag) => (
                 <span
                   key={tag}
                   className="rounded-full bg-[#00bf63]/10 px-3 py-1 text-xs font-semibold text-[#007c42]"
@@ -133,20 +149,21 @@ export default function HomePage() {
                 </span>
               ))}
             </div>
+
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
-                to="/recentwork"
+                to="/featuredwork/moedabarber-studios"
+                className="inline-flex items-center gap-2 rounded-full bg-[#00bf63] px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-[#00ab59]"
+              >
+                View Case Study <ArrowRight size={16} />
+              </Link>
+
+              <Link
+                to="/featuredwork"
                 className="inline-flex items-center gap-2 rounded-full border border-[#00bf63]/30 bg-white/70 px-5 py-3 text-sm font-bold text-[#008a49] transition hover:border-[#00bf63] hover:text-[#00bf63]"
               >
                 View More Projects <ArrowRight size={16} />
               </Link>
-              <a
-                href="https://www.smallbusinesscommissioner.gov.uk/"
-                target="_blank"
-                className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-[#00bf63]"
-              >
-                Visit Live Site <ExternalLink size={16} />
-              </a>
             </div>
           </div>
         </div>
@@ -224,62 +241,38 @@ export default function HomePage() {
         id="testimonials"
         className="scroll-mt-24 bg-[#eef4f0] px-5 py-24 md:px-8"
       >
-        <div className="mx-auto max-w-5xl">
-          <SectionHeader eyebrow="Testimonial" title="Professional Feedback" />
+        <div className="mx-auto max-w-7xl">
+          <SectionHeader
+            eyebrow="Testimonial"
+            title="Client & Professional Feedback"
+          />
 
-          {/* Single featured testimonial */}
-
-          {testimonials.map((testimonial) => (
-            <div
-              key={testimonial.id}
-              className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-lg shadow-slate-900/5 md:p-12"
-            >
-              <p className="text-6xl font-black leading-none text-[#00bf63]">
-                “
-              </p>
-              <p className="mt-6 max-w-3xl text-xl leading-9 text-slate-700">
-                {testimonial.quote}
-              </p>
-
-              <div className="mt-8">
-                <p className="font-bold text-slate-950">
-                  {testimonial.company}
+          <div className="grid gap-6 md:grid-cols-2">
+            {testimonials.map((testimonial) => (
+              <div
+                key={testimonial.id}
+                className="flex flex-col rounded-[2rem] border border-slate-200 bg-white p-8 shadow-lg shadow-slate-900/5"
+              >
+                <p className="text-5xl font-black leading-none text-[#00bf63]">
+                  “
                 </p>
 
-                <p className="text-sm text-slate-500">
-                  {testimonial.description}
+                <p className="mt-6 flex-1 text-lg leading-8 text-slate-700">
+                  {testimonial.quote}
                 </p>
+
+                <div className="mt-8">
+                  <p className="font-bold text-slate-950">
+                    {testimonial.company}
+                  </p>
+
+                  <p className="text-sm text-slate-500">
+                    {testimonial.description}
+                  </p>
+                </div>
               </div>
-            </div>
-          ))}
-
-          {/*
-      Future multi-testimonial layout
-
-      <div className="grid gap-6 md:grid-cols-3">
-          <div
-            key={testimonial.id}
-            className="rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-lg shadow-slate-900/5"
-          >
-            <p className="text-5xl font-black text-[#00bf63]">
-              “
-            </p>
-
-            <p className="mt-3 leading-7 text-slate-700">
-              {testimonial.quote}
-            </p>
-            <div className="mt-8">
-                <p className="font-bold text-slate-950">
-                  {testimonial.company}
-                </p>
-                <p className="mt-6 text-sm font-semibold text-slate-500">
-                  {testimonial.description}
-                </p>
-              </div>
+            ))}
           </div>
-        ))}
-      </div>
-    */}
         </div>
       </section>
 

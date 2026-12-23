@@ -4,7 +4,7 @@ import { ExternalLink, Mail, ArrowRight, ArrowLeft } from "lucide-react";
 import { projects } from "../data/projects";
 
 // Adding animated shapes and mapping through project.js to get info for cards to be displayed on recent work page.
-export default function RecentWork() {
+export default function FeaturedWork() {
   return (
     <main className="relative overflow-hidden bg-[#eef4f0] px-5 py-20 md:px-8">
       <AnimatedShapes density="low" />
@@ -37,14 +37,18 @@ export default function RecentWork() {
               className="flex h-full flex-col rounded-[2rem] border border-slate-200 bg-white/80 p-7 shadow-lg shadow-slate-900/5 backdrop-blur-xl md:p-8"
             >
               <div className="flex-1">
-                <div className="overflow-hidden rounded-2xl border border-slate-200">
+                <div className="relative aspect-[5/2] overflow-hidden rounded-2xl border border-slate-200">
                   <img
                     src={project.image}
                     alt={project.imageAlt}
                     width="1200"
                     height="700"
                     loading={index < 2 ? "eager" : "lazy"} // first two projects load immediately and the others utilise lazy loading.
-                    className="block h-auto w-full"
+                    className="block h-full w-full object-cover object-top"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-white/15"
                   />
                 </div>
 
@@ -86,17 +90,25 @@ export default function RecentWork() {
 
                   <div>
                     <h3 className="text-sm font-black text-slate-950">
-                      Recognition
+                      Outcome
                     </h3>
                     <p className="mt-2 text-sm leading-6 text-slate-600">
-                      {project.recognition}
+                      {project.recognition || project.outcome}
                     </p>
                   </div>
                 </div>
               </div>
 
-              {/* Conditionally rendering project link for now. */}
+              {/* Conditionally rendering project link and case study link */}
               <div className="mt-8 flex flex-wrap gap-3">
+                {project.caseStudy && (
+                  <Link
+                    to={project.caseStudy}
+                    className="inline-flex items-center gap-2 rounded-full bg-[#00bf63] px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-[#18d875]"
+                  >
+                    View Case Study <ArrowRight size={16} />
+                  </Link>
+                )}
                 {project.link && (
                   <a
                     href={project.link}

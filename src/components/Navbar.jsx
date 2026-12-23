@@ -40,8 +40,8 @@ export default function Navbar() {
           <a href="/#process" className="transition hover:text-[#00bf63]">
             Process
           </a>
-          <a href="/#recentwork" className="transition hover:text-[#00bf63]">
-            Recent Work
+          <a href="/#featuredwork" className="transition hover:text-[#00bf63]">
+            Featured Work
           </a>
           <a href="/#testimonials" className="transition hover:text-[#00bf63]">
             Testimonials
@@ -114,7 +114,7 @@ export default function Navbar() {
                 Process
               </a>
               <a
-                href="/#recentwork"
+                href="/#featuredwork"
                 onClick={closeMenu}
                 className="rounded-2xl px-4 py-3 text-left hover:bg-slate-50"
               >

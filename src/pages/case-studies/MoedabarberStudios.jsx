@@ -190,7 +190,7 @@ export default function MoedabarberStudios() {
         </section>
         <section className="bg-[#eef4f0] py-16 md:py-20">
           <div className={shell}>
-            <p className={label}>First visits</p>
+            <p className={label}>Building trust</p>
             <h2 className={heading}>Introducing the team</h2>
             <p className={copy}>
               A name and a price tell you little about someone’s style. I added
@@ -265,6 +265,21 @@ export default function MoedabarberStudios() {
           </div>
         </section>
         <footer className={shell + " py-16 md:py-24"}>
+          {/* Project outcome */}
+          <section className="mb-14 max-w-4xl border-b border-slate-200 pb-14">
+            <h2 className={label}>Outcome</h2>
+
+            <p className={copy}>
+              The updated website made it easier for customers to explore the
+              services available, get to know the team and book appointments
+              without having to select their preferred barber twice.
+            </p>
+
+            <p className={copy}>
+              Following the changes, the business owner reported that customers
+              had found the new booking process much easier to use.
+            </p>
+          </section>
           {client && (
             <figure className="max-w-4xl">
               <p className={label}>Client feedback</p>

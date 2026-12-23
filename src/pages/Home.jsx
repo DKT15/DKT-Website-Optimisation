@@ -68,10 +68,10 @@ export default function HomePage() {
               <span className="text-[#00bf63]">better.</span>
             </h1>
             <p className="mt-8 max-w-xl text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">
-              I help small businesses manage and improve their websites, making
-              them easier to find, navigate and use. From ongoing website
-              support to targeted improvements, I help visitors understand your
-              business and get in touch.
+              I help micro, small and medium-sized businesses manage and improve
+              their websites, making them easier to find, navigate and use. From
+              ongoing website support to targeted improvements, I help visitors
+              understand your business and get in touch.
             </p>
             <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
               <Button

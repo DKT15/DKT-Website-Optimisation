@@ -209,19 +209,25 @@ export default function HomePage() {
         className="scroll-mt-24 bg-[#f7faf7] px-5 py-24 md:px-8"
       >
         <div className="mx-auto max-w-7xl">
-          <SectionHeader eyebrow="Process" title="Simple. Clear. Effective." />
+          <SectionHeader eyebrow="Process" title="How I work" />
           <div className="grid gap-6 md:grid-cols-4">
             {[
               [
                 "Audit",
-                "I review your site and identify what may be holding it back.",
+                "	I review your website and identify opportunities for improvement.",
               ],
               [
                 "Plan",
-                "You receive clear priorities based on what will be most useful.",
+                "We agree on priorities based on your business needs and goals.",
               ],
-              ["Optimise", "I implement agreed improvements across your site."],
-              ["Review", "You get a simple summary of what changed and why."],
+              [
+                "Optimise",
+                "	I implement the agreed improvements across your site.",
+              ],
+              [
+                "Review",
+                "	I review the changes with you and discuss any ongoing support.",
+              ],
             ].map(([title, text], index) => (
               <div
                 key={title}
@@ -282,19 +288,27 @@ export default function HomePage() {
         className="scroll-mt-24 bg-[#f7faf7] px-5 py-24 md:px-8"
       >
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-          <SectionHeader
-            eyebrow="About"
-            title="Website optimisation with practical experience behind it."
-          />
+          <SectionHeader eyebrow="About" title="A little about me" />
           <div className="text-lg leading-8 text-slate-700">
             <p>
-              I am Danté Kellman-Thompson, a Website Optimisation Specialist
-              with experience managing, relaunching and improving public-facing
-              websites at a national level.
+              I am Danté Kellman-Thompson, a Website Management and Optimisation
+              Specialist with over eight years of experience in digital
+              communications, working across the public sector, higher education
+              and independent businesses.
+              <br />
+              <br />
+              My experience includes managing national websites, leading an
+              award-winning website redevelopment and working directly with
+              small businesses to improve their online presence.
             </p>
             <p className="mt-5">
-              My focus is on practical improvements that make websites easier to
-              use, easier to understand and better set up to support enquiries.
+              Alongside website management, I have experience in digital
+              content, SEO, social media, analytics and digital project
+              delivery.
+              <br />
+              <br />I work directly with businesses to understand their
+              priorities and provide straightforward, practical support tailored
+              to their needs.
             </p>
           </div>
         </div>
